@@ -1,0 +1,12 @@
+pluginManagement {
+	repositories {
+		maven { url = 'https://repo.spring.io/snapshot' }
+		gradlePluginPortal()
+	}
+}
+rootProject.name = 'base'
+include 'base-client'
+include 'base-core'
+include 'base-service'
+include 'base-vo'
+
