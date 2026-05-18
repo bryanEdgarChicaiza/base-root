@@ -1,4 +1,4 @@
-package com.ec.be.tool.base.config;
+package ec.com.bc.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

@@ -1,11 +1,11 @@
-package com.ec.be.tool.base;
+package ec.com.bc;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.context.annotation.Import;
-import com.ec.be.tool.base.config.BaseConfiguration;
+import ec.com.bc.config.BaseConfiguration;
 
-@SpringBootApplication(scanBasePackages = "com.ec.be.tool.base")
+@SpringBootApplication(scanBasePackages = "ec.com.bc")
 @Import(BaseConfiguration.class)
 public class BaseApplication {
 

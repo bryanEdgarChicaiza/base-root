@@ -1,4 +1,4 @@
-package com.ec.be.tool.base.controller;
+package ec.com.bc.controller;
 
 import java.util.List;
 import ec.com.bc.usuarios.service.IUserService;
